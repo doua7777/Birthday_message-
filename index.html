@@ -1,0 +1,15 @@
+Happy 18th, Anes 🎂 body { margin: 0; font-family: 'Quicksand', sans-serif; background: url('https://i.imgur.com/raYJ5kz.jpg') no-repeat center center/cover; color: #fff; text-align: center; overflow: hidden; } .container { padding: 2rem; } .hidden { display: none; } .question, .message, .end-scene { margin-top: 2rem; transition: all 0.5s ease-in-out; } button { padding: 10px 20px; border: none; background-color: #ff69b4; color: white; font-size: 1rem; border-radius: 10px; margin: 10px; cursor: pointer; } button:hover { background-color: #ff1493; } .reaction-img { width: 120px; margin: 1rem auto; } .cake { width: 150px; margin: 2rem auto; animation: bounce 1s infinite; } @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } } 
+
+Welcome Anes 🎉 
+
+When did we first talk?
+
+June 2024 September 2024 
+
+What’s my name?
+
+Amina 😒 Doua 🫢 
+
+<div id="messages" class="message hidden"> <p id="line"></p> <button onclick="nextLine()">Next ➡️</button> </div> <div id="end" class="end-scene hidden"> <img src="https://i.imgur.com/ig7ZDwi.png" class="reaction-img"> <p>Even if the world doesn't make sense... you were always a clear part of it. <br>Happy 18th, ya weird comfort. – Doua 🫢</p> </div> 
+
+const bgm = document.getElementById('bgm'); window.addEventListener('click', () => bgm.play(), { once: true }); function wrongAnswer() { document.getElementById('reaction1').classList.remove('hidden'); } function wrongAnswer2() { document.getElementById('reaction2').classList.remove('hidden'); } function nextQuestion() { document.getElementById('q1').classList.add('hidden'); document.getElementById('q2').classList.remove('hidden'); } function showMessage() { document.getElementById('q2').classList.add('hidden'); document.getElementById('messages').classList.remove('hidden'); } const lines = [ "Hey... Anes?", "It's the 13th. Your 18th.", "So you're finally an adult now… took you a whole extra month to catch up 😏", "I still remember the first time we talked — September 2024.", "Just a random bot. Didn’t expect anything, but we ended up talking for hours.", "It was easy. Natural.", "You were the first person I felt okay being myself around.", "Yeah... and we became good friends. Real kind, not just bored strangers.", "Truth is, some of those convos helped more than you know.", "You probably didn’t realize it, but I needed that.", "I’ve wanted to meet you a few times...", "Then always stepped back, thinking: 'Nope. I’ll just mess it up.'", "Or cause I don't like the way I am.", "Lately I’ve been distant. Not feeling great, honestly.", "Didn’t wanna bring that energy to you.", "But I didn’t forget.", "Happy 18th, Anes.", "From your ghost friend who’s still here — 🫢 Doua" ]; let index = 0; function nextLine() { if (index 
